@@ -1,0 +1,11 @@
+
+input{
+    margin-bottom: 15px;
+}
+textarea{
+    width: 300px;
+    height: 120px;
+}
+button{
+    margin-top: 20px;
+}
